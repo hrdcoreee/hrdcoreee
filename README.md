@@ -21,7 +21,6 @@ I'm a hobbyist developer from Russia who likes making small, fast, slightly curs
 - **Console homebrew** — mostly Xbox 360
 - **iOS & jailbreak** — runtime tweaks, legacy iDevices, downgrades & checkm8 tooling
 - **Android** — lightweight apps, Material 3 & minimal ASCII/TUI widgets
-- **osu!** — low-latency input hacks and custom tablet driver builds
 - **Tinkering** — BLE LED strips, networking/TUN daemons, and reversing stuff just to see how it works
 
 ---
