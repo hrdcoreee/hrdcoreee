@@ -53,7 +53,6 @@ My Arch Linux setup configs live in [dotfiles](https://github.com/hrdcoreee/dotf
 - **[Axis](https://github.com/AxisProxy/Axis)** — cross-platform Mihomo proxy client for Windows & Android with Material 3 Expressive (`Dart` / `Flutter`)
 - **[X360Gram](https://github.com/hrdcoreee/X360Gram)** — native Telegram client for Xbox 360 (`C#` / `.NET 10`)
 - **[tmwidgets](https://github.com/hrdcoreee/tmwidgets)** — ASCII / TUI home-screen widgets for Android (`Kotlin`)
-- **[clashify](https://github.com/hrdcoreee/clashify)** — rootful iOS 14 Mihomo TUN wrapper (`Obj-C` / `C` / `JS`)
 - **[tgliteperf](https://github.com/hrdcoreee/tgliteperf)** — performance tweak for Telegram/Swiftgram on older iPhones (`Obj-C`)
 - **[tabletizer](https://github.com/hrdcoreee/tabletizer)** — Android-to-PC graphics tablet for osu! (`Java`)
 
